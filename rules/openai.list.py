@@ -1,0 +1,19 @@
+# OpenAI / ChatGPT 全量域名
+DOMAIN,chat.openai.com
+DOMAIN,ios.chat.openai.com
+DOMAIN,android.chat.openai.com
+DOMAIN,api.openai.com
+DOMAIN,api.statsig.com
+DOMAIN,api.openai.com.edgekey.net
+DOMAIN,openaipublic.azureedge.net
+DOMAIN,openaipublic.blob.core.windows.net
+DOMAIN,openaipublic.azureedge.net.cdn.cloudflare.net
+DOMAIN,auth.openai.com
+DOMAIN,login.openai.com
+DOMAIN,platform.openai.com
+DOMAIN,cdn.openai.com
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN-KEYWORD,openai
+DOMAIN-KEYWORD,chatgpt
+DOMAIN-KEYWORD,oai
