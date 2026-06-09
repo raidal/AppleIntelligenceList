@@ -17,3 +17,205 @@ DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,chatgpt
 DOMAIN-KEYWORD,oai
+
+# ============================================================
+# AI Services - Quantumult X Subscription List
+# 策略组名：AI
+# 适用：Quantumult X 远程分流订阅 / 本地分流
+# 说明：如你的策略组不叫 AI，请批量替换最后一列策略名
+# ============================================================
+
+# =========================
+# Apple Intelligence / Siri / Search
+# =========================
+HOST,guzzoni.apple.com,AI
+HOST-SUFFIX,smoot.apple.com,AI
+HOST,apple-relay.cloudflare.com,AI
+HOST,apple-relay.fastly-edge.com,AI
+HOST,cp4.cloudflare.com,AI
+HOST,apple-relay.apple.com,AI
+
+# Apple Account / iCloud 连接辅助
+HOST,account.apple.com,AI
+HOST,idmsa.apple.com,AI
+HOST,gsa.apple.com,AI
+HOST,appleid.cdn-apple.com,AI
+HOST,setup.icloud.com,AI
+HOST,setup.apple.com,AI
+HOST,probe.icloud.com,AI
+HOST,pong.icloud.com,AI
+HOST,mask.icloud.com,AI
+HOST,mask-h2.icloud.com,AI
+HOST,mask-api.icloud.com,AI
+HOST-SUFFIX,apple-cloudkit.com,AI
+HOST-SUFFIX,icloud-content.com,AI
+HOST-SUFFIX,icloud.com,AI
+
+# =========================
+# ChatGPT / OpenAI
+# =========================
+HOST-SUFFIX,chatgpt.com,AI
+HOST-SUFFIX,openai.com,AI
+HOST-SUFFIX,auth.openai.com,AI
+HOST-SUFFIX,oaistatic.com,AI
+HOST-SUFFIX,oaiusercontent.com,AI
+HOST-SUFFIX,featuregates.org,AI
+HOST-SUFFIX,statsig.com,AI
+HOST-SUFFIX,statsigapi.net,AI
+HOST-SUFFIX,intercom.io,AI
+HOST-SUFFIX,intercomcdn.com,AI
+HOST-SUFFIX,ct.sendgrid.net,AI
+
+HOST,chat.openai.com,AI
+HOST,android.chat.openai.com,AI
+HOST,ios.chat.openai.com,AI
+HOST,desktop.chat.openai.com,AI
+HOST,ws.chatgpt.com,AI
+HOST,tcr9i.chat.openai.com,AI
+HOST,auth0.openai.com,AI
+HOST,setup.auth.openai.com,AI
+HOST,cdn.openaimerge.com,AI
+HOST,prodregistryv2.org,AI
+HOST,events.statsigapi.net,AI
+HOST,featureassets.org,AI
+HOST,o207216.ingest.sentry.io,AI
+HOST,o33249.ingest.sentry.io,AI
+HOST,rum.browser-intake-datadoghq.com,AI
+
+# OpenAI 登录 / 支付 / 企业身份辅助
+HOST,cdn.workos.com,AI
+HOST,forwarder.workos.com,AI
+HOST,setup.workos.com,AI
+HOST,images.workoscdn.com,AI
+HOST,workos.imgix.net,AI
+HOST,js.stripe.com,AI
+HOST,challenges.cloudflare.com,AI
+
+# ChatGPT iOS / Apple App Attest 辅助
+HOST,register.appattest.apple.com,AI
+HOST,humb.apple.com,AI
+
+# =========================
+# Google Gemini App
+# =========================
+HOST,gemini.google.com,AI
+HOST,bard.google.com,AI
+HOST,lh5.googleusercontent.com,AI
+HOST,lh3.googleusercontent.com,AI
+HOST,lh3.google.com,AI
+HOST,www.googleapis.com,AI
+HOST,apis.google.com,AI
+HOST,ssl.gstatic.com,AI
+HOST,www.gstatic.com,AI
+HOST,fonts.googleapis.com,AI
+HOST,fonts.gstatic.com,AI
+HOST,play.google.com,AI
+HOST,ogs.google.com,AI
+HOST,www.google.com,AI
+HOST,jnn-pa.googleapis.com,AI
+HOST,waa-pa.clients6.google.com,AI
+HOST,ogads-pa.clients6.google.com,AI
+HOST,csp.withgoogle.com,AI
+HOST,www.googletagmanager.com,AI
+HOST,www.google-analytics.com,AI
+HOST,optimizationguide-pa.googleapis.com,AI
+HOST,content-autofill.googleapis.com,AI
+
+# Gemini 图片 / YouTube / Maps 联动
+HOST,i.ytimg.com,AI
+HOST,yt3.ggpht.com,AI
+HOST,www.youtube.com,AI
+HOST,maps.gstatic.com,AI
+HOST,maps.googleapis.com,AI
+HOST,streetviewpixels-pa.googleapis.com,AI
+HOST,encrypted-tbn0.gstatic.com,AI
+HOST,encrypted-tbn1.gstatic.com,AI
+HOST,encrypted-tbn2.gstatic.com,AI
+HOST,encrypted-tbn3.gstatic.com,AI
+
+# Gemini 官方列表里出现的广告/统计相关域名
+HOST,static.doubleclick.net,AI
+HOST,td.doubleclick.net,AI
+HOST,googleads.g.doubleclick.net,AI
+
+# =========================
+# Gemini API / Google AI Studio / Google AI for Developers
+# =========================
+HOST,aistudio.google.com,AI
+HOST,ai.google.dev,AI
+HOST,generativelanguage.googleapis.com,AI
+HOST-SUFFIX,googleapis.com,AI
+HOST-SUFFIX,gstatic.com,AI
+HOST-SUFFIX,googleusercontent.com,AI
+
+# Gemini Code Assist / Cloud Code
+HOST,cloudcode-pa.googleapis.com,AI
+HOST,cloudaicompanion.googleapis.com,AI
+HOST,cloudresourcemanager.googleapis.com,AI
+HOST,serviceusage.googleapis.com,AI
+HOST,oauth2.googleapis.com,AI
+HOST,accounts.google.com,AI
+
+# =========================
+# Anthropic Claude
+# =========================
+HOST-SUFFIX,anthropic.com,AI
+HOST-SUFFIX,claude.ai,AI
+
+# =========================
+# Perplexity
+# =========================
+HOST-SUFFIX,perplexity.ai,AI
+HOST-SUFFIX,pplx.ai,AI
+
+# =========================
+# Microsoft Copilot / Bing AI
+# =========================
+HOST-SUFFIX,copilot.microsoft.com,AI
+HOST-SUFFIX,bing.com,AI
+HOST-SUFFIX,bingapis.com,AI
+HOST-SUFFIX,bing.net,AI
+HOST-SUFFIX,microsoft.com,AI
+HOST-SUFFIX,live.com,AI
+HOST-SUFFIX,msn.com,AI
+
+# =========================
+# xAI Grok
+# =========================
+HOST-SUFFIX,x.ai,AI
+HOST-SUFFIX,grok.com,AI
+
+# =========================
+# Poe
+# =========================
+HOST-SUFFIX,poe.com,AI
+HOST-SUFFIX,quora.com,AI
+
+# =========================
+# Midjourney / Discord
+# =========================
+HOST-SUFFIX,midjourney.com,AI
+HOST-SUFFIX,discord.com,AI
+HOST-SUFFIX,discordapp.com,AI
+HOST-SUFFIX,discordapp.net,AI
+
+# =========================
+# Stability / Leonardo / Runway / Suno / ElevenLabs
+# =========================
+HOST-SUFFIX,stability.ai,AI
+HOST-SUFFIX,stablediffusionapi.com,AI
+HOST-SUFFIX,leonardo.ai,AI
+HOST-SUFFIX,runwayml.com,AI
+HOST-SUFFIX,suno.com,AI
+HOST-SUFFIX,elevenlabs.io,AI
+
+# =========================
+# Cursor / Windsurf / Replit / Vercel v0
+# =========================
+HOST-SUFFIX,cursor.com,AI
+HOST-SUFFIX,cursor.sh,AI
+HOST-SUFFIX,windsurf.com,AI
+HOST-SUFFIX,codeium.com,AI
+HOST-SUFFIX,replit.com,AI
+HOST-SUFFIX,v0.dev,AI
+HOST-SUFFIX,vercel.com,AI
